@@ -1,0 +1,7 @@
+:HL["/ahmed-ramzy-portfolio/_next/static/chunks/0_b7iatzjl6pp.css","style"]
+:HL["/ahmed-ramzy-portfolio/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ahmed-ramzy-portfolio/_next/static/media/4fb4363ca5982ca4-s.p.40_3w74kn95bo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ahmed-ramzy-portfolio/_next/static/media/7015758c94fe7945-s.p.0ggqn9ig56u4s.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ahmed-ramzy-portfolio/_next/static/media/f9a7f4f17784fbaa-s.p.08tn9snzkmifr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"IsaNyjTQzD28lZUN8N9mn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
