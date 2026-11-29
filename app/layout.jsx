@@ -28,7 +28,7 @@ export const metadata = {
   title: 'Ahmed Ramzy | Full-Stack Web Developer',
   description:
     'Ahmed Ramzy - Full-Stack Web Developer. React, TypeScript, Laravel, .NET. View projects and download my CV.',
-  icons: { icon: '/favicon.svg' },
+  icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/favicon.svg` },
   openGraph: {
     title: 'Ahmed Ramzy | Full-Stack Web Developer',
     description:

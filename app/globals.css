@@ -562,6 +562,12 @@ ul {
   height: 20px;
 }
 
+.orbit-badge .orbit-ring,
+.orbit-badge text {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
 .orbit-badge text {
   font-size: 9px;
   font-weight: 600;
