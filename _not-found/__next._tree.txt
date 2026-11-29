@@ -1,4 +1,4 @@
-:HL["/ahmed-ramzy-portfolio/_next/static/chunks/0_b7iatzjl6pp.css","style"]
+:HL["/ahmed-ramzy-portfolio/_next/static/chunks/3q8ot4fhure78.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"GqTQQHHztw3tWFLAaOy2G","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-396-t3l0suwAt9ocXCO8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
